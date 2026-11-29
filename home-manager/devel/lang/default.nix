@@ -10,6 +10,7 @@
     ./cc.nix
     ./elixir.nix
     ./erlang.nix
+    ./go.nix
     ./latex.nix
     ./markdown.nix
     ./nix.nix
