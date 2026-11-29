@@ -9,6 +9,5 @@
   # TODO: add tests
   home.packages = with pkgs; [
     pandoc
-    hugo
   ];
 }

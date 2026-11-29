@@ -1,4 +1,9 @@
-{ config, lib, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 {
   # TODO: add tests
@@ -6,5 +11,7 @@
     html-tidy
     stylelint
     js-beautify
+
+    hugo
   ];
 }
