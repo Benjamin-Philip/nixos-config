@@ -67,6 +67,7 @@
     <property name="plugin-6" type="string" value="systray">
       <property name="square-icons" type="bool" value="true"/>
       <property name="known-legacy-items" type="array">
+        <value type="string" value="system-config-printer"/>
         <value type="string" value="no network connection"/>
         <value type="string" value="xfce4-power-manager"/>
         <value type="string" value="wi-fi network connection “kryptic” active: kryptic (65%)"/>
