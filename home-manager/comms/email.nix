@@ -36,5 +36,5 @@
   };
 
   # use gmail's unread status
-  programs.notmuch.new.tags = [ "inbox" ];
+  programs.notmuch.settings.new.tags = [ "inbox" ];
 }

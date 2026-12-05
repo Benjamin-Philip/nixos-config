@@ -7,7 +7,7 @@
 
 {
   home.packages = with pkgs; [
-    texlive.combined.scheme-full
+    texliveFullWithDocs
     texlab
 
     plantuml
