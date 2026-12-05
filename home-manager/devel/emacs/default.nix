@@ -18,13 +18,9 @@
     nerd-fonts.symbols-only
 
     # :checkers spell
-    (hunspellWithDicts (
-      with pkgs.hunspellDicts;
-      [
-        en_GB-large
-        en_US-large
-      ]
-    ))
+    hunspell
+    hunspellDicts.en_GB-large
+    hunspellDicts.en_US-large
 
     # :tools docker
     dockfmt
