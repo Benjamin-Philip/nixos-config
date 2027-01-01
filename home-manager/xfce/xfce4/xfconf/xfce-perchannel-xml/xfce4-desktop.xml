@@ -6,13 +6,13 @@
     <property name="screen0" type="empty">
       <property name="monitoreDP-1" type="empty">
         <property name="workspace0" type="empty">
-          <property name="last-image" type="string" value="/nix/store/2ks3dlszcqvsmv9hcczq1addxwimxizx-wallpaper.png"/>
+          <property name="last-image" type="string" value="/nix/store/ka2ymn1kn4x02236hwd0fa69g8559dqp-wallpaper.png"/>
           <property name="image-style" type="int" value="5"/>
         </property>
       </property>
       <property name="monitorHDMI-1" type="empty">
         <property name="workspace0" type="empty">
-          <property name="last-image" type="string" value="/nix/store/2ks3dlszcqvsmv9hcczq1addxwimxizx-wallpaper.png"/>
+          <property name="last-image" type="string" value="/nix/store/ka2ymn1kn4x02236hwd0fa69g8559dqp-wallpaper.png"/>
           <property name="image-style" type="int" value="5"/>
         </property>
       </property>
